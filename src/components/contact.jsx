@@ -63,7 +63,7 @@ const Contact = () => {
       setLoading(false);
       setStatus({
         type: 'success',
-        text: '✅ ¡Listo! Se han abierto WhatsApp y tu correo para completar el envío.'
+        text: '¡Listo! Se han abierto WhatsApp y tu correo para completar el envío.'
       });
       setFormState({ name: '', email: '', phone: '', service: '', message: '' });
     }, 1500);
@@ -78,50 +78,50 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-20 bg-background border-t border-white/5 relative">
+    <section id="contact" className="py-20 bg-white border-t border-gray-200 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
           <div>
-            <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">
+            <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6">
               ¿Listo para Llevar tu Proyecto al Siguiente Nivel?
             </h2>
-            <p className="text-lg text-gray-400 mb-8">
+            <p className="text-lg text-gray-600 mb-8">
               Completa el formulario y recibe un presupuesto personalizado en menos de 24 horas
             </p>
 
             <div className="space-y-6">
-              <div className="flex items-center gap-4 text-gray-300">
-                <div className="w-12 h-12 bg-surface border border-white/10 rounded-full flex items-center justify-center text-primary shrink-0">
+              <div className="flex items-center gap-4 text-gray-600">
+                <div className="w-12 h-12 bg-gray-50 border border-gray-200 rounded-full flex items-center justify-center text-primary shrink-0">
                   <Mail className="h-5 w-5" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-white">Email</h4>
-                  <p>info@tuempresa.com</p>
+                  <h4 className="font-semibold text-gray-900">Email</h4>
+                  <p>infraestructura.digital.corp@gmail.com</p>
                 </div>
               </div>
 
-              <div className="flex items-center gap-4 text-gray-300">
-                <div className="w-12 h-12 bg-surface border border-white/10 rounded-full flex items-center justify-center text-primary shrink-0">
+              <div className="flex items-center gap-4 text-gray-600">
+                <div className="w-12 h-12 bg-gray-50 border border-gray-200 rounded-full flex items-center justify-center text-primary shrink-0">
                   <Phone className="h-5 w-5" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-white">WhatsApp</h4>
-                  <p>+591 62747536  </p>
+                  <h4 className="font-semibold text-gray-900">WhatsApp</h4>
+                  <p>+591 78292585  </p>
                 </div>
               </div>
             </div>
           </div>
 
-          <form onSubmit={handleSubmit} className="bg-surface/50 border border-white/10 p-8 rounded-2xl backdrop-blur-sm">
+          <form onSubmit={handleSubmit} className="bg-gray-50 border border-gray-200 p-8 rounded-2xl backdrop-blur-sm">
             <div className="space-y-6">
               <div>
-                <label className="block text-sm font-medium text-gray-300 mb-2">Nombre Completo *</label>
+                <label className="block text-sm font-medium text-gray-700 mb-2">Nombre Completo *</label>
                 <input
                   type="text"
                   name="name"
                   required
                   placeholder="Tu nombre"
-                  className="w-full bg-background border border-white/10 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-transparent transition-all"
+                  className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-transparent transition-all"
                   onChange={handleChange}
                   value={formState.name}
                 />
@@ -129,19 +129,19 @@ const Contact = () => {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
-                  <label className="block text-sm font-medium text-gray-300 mb-2">Email *</label>
+                  <label className="block text-sm font-medium text-gray-700 mb-2">Email *</label>
                   <input
                     type="email"
                     name="email"
                     required
-                    placeholder="tu@email.com"
+                    placeholder="infraestructura.digital.corp@gmail.com"
                     className="w-full bg-background border border-white/10 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-transparent transition-all"
                     onChange={handleChange}
                     value={formState.email}
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-gray-300 mb-2">Teléfono</label>
+                  <label className="block text-sm font-medium text-gray-700 mb-2">Teléfono</label>
                   <input
                     type="tel"
                     name="phone"
@@ -154,14 +154,14 @@ const Contact = () => {
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-gray-300 mb-2">Servicio de Interés *</label>
+                <label className="block text-sm font-medium text-gray-700 mb-2">Servicio de Interés *</label>
                 <select
                   name="service"
                   required
                   value={formState.service}
                   onChange={handleChange}
 
-                  className="w-full bg-background border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-transparent transition-all"
+                  className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 text-gray-900 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-transparent transition-all"
                 >
                   <option value="" disabled>
                     Selecciona un servicio
@@ -175,7 +175,7 @@ const Contact = () => {
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-gray-300 mb-2">Cuéntanos sobre tu proyecto *</label>
+                <label className="block text-sm font-medium text-gray-700 mb-2">Cuéntanos sobre tu proyecto *</label>
                 <textarea
                   name="message"
                   required

@@ -49,12 +49,12 @@ const Portfolio = () => {
     : projects.filter(project => project.category === filter);
 
   return (
-    <section id="portfolio" className="py-20 bg-surface border-t border-white/5">
+    <section id="portfolio" className="py-20 bg-gray-50 border-t border-gray-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row justify-between items-end mb-12">
           <div className="mb-6 md:mb-0">
-            <h2 className="text-3xl md:text-5xl font-bold text-white mb-4">Proyectos Destacados</h2>
-            <p className="text-lg text-gray-400 max-w-xl">
+            <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-4">Proyectos Destacados</h2>
+            <p className="text-lg text-gray-600 max-w-xl">
               Algunos de nuestros trabajos recientes que demuestran nuestra experiencia y calidad
             </p>
           </div>
@@ -66,7 +66,7 @@ const Portfolio = () => {
                 onClick={() => setFilter(cat)}
                 className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${filter === cat
                   ? 'bg-primary text-white shadow-lg shadow-primary/25'
-                  : 'bg-surface border border-white/10 text-gray-400 hover:text-white hover:border-white/30'
+                  : 'bg-white border border-gray-200 text-gray-600 hover:text-gray-900 hover:border-gray-400'
                   }`}
               >
                 {cat}
@@ -77,7 +77,7 @@ const Portfolio = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {filteredProjects.map((project) => (
-            <div key={project.id} className="group relative overflow-hidden rounded-2xl aspect-video bg-gray-800 border border-white/10">
+            <div key={project.id} className="group relative overflow-hidden rounded-2xl aspect-video bg-gray-100 border border-gray-200">
               <img
                 src={project.image}
                 alt={project.title}
